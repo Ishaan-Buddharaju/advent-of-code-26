@@ -18,11 +18,18 @@ def main():
             freq[id] = 1
 
     ids = sorted(freq.items(), key= lambda x: x[1], reverse=True)
+    assert(len(ids) >= 3)
     first = ids[0][0]
     second = ids[1][0]
     third = ids[2][0]
-    print("Top 3 are " + str(first) + "," + str(second) + "," + str(third) ) 
-    print("Multiplyed: " + str(first * second * third))
+    print("Top 3 are " + str(first) + " , " + str(second) + " , " + str(third) ) 
+    print("Multiplyed: " + str(first * second * third) + "\n")
+    last = ids[-1][0]
+    secondLast = ids[-2][0]
+    thirdLast = ids[-3][0]
+    print("Bottom 3 are " + str(last) + " , " + str(secondLast) + " , " + str(thirdLast) )
+    print("Multiplyed: " + str(last * secondLast * thirdLast))
+
 
 if __name__ == "__main__":
     main()
